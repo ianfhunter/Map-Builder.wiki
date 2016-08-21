@@ -4,6 +4,7 @@ Welcome to the Map-Builder wiki!
 
 [Custom Tiles](Custom Tiles)
 
+[Gallery](Gallery)
 
 ***
 
