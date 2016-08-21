@@ -1,7 +1,7 @@
 If you feel like sharing, let's see some of the maps you've made.
 
 
-![](https://i.gyazo.com/055b821127ed2882e6da962d5d576fb6.png)
+![](https://i.gyazo.com/0812efcf6d9bcfaa6da5109ee364c621.png)
 
 ![](https://i.gyazo.com/9aeb702bc6ce54d229c85dadff60e5b1.png)
 
